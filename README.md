@@ -64,13 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Viacelere is a Spanish real‑estate development and construction company that builds, sells and manages residential and commercial properties. It promotes new‑build projects, offers a portfolio of apartments, houses and garages, and provides tools such as mortgage and energy‑efficiency calculators. The firm emphasizes sustainable building practices and customer service, operating primarily in Spain with a growing online presence.
+Viacelere is a Spanish real‑estate development company specializing in new‑build residential and commercial projects. It offers a portfolio of properties, including apartments, garages, and investment opportunities, and provides tools such as mortgage and energy‑efficiency calculators. The company maintains a customer‑service portal for inquiries and showcases its projects through a multilingual website.
 
-**Areas:** RealEstate · Construction · Developer · Spain · Property
+**Areas:** RealEstate · Development · Spain · Residential · Commercial
 
 ## Viacelere on APIs.io
 
 Everything profiled for Viacelere is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/viacelere/](https://apis.io/providers/viacelere/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Viacelere API](https://apis.io/apis/viacelere/viacelere-api/) — Provides real‑estate related data and calculators as described in the public guides.
 
 ### Published properties
 
@@ -94,25 +98,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 11.0** — emerging · rubric 0.27.0 · scored 2026-12-15
+**Kin Score 10.2** — minimal · rubric 0.30.0 · scored 2026-12-16
 
 | Facet | Score |
 |---|---|
-| Discoverability | 46.4 |
+| Discoverability | 55.4 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 21.1 |
+| Access clarity | 17.0 |
 
-**Agent readiness 3.1** — human-only
+**Agent readiness 0.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -131,8 +135,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/viacelere/](https://apis.io/providers/viacelere/).
 
